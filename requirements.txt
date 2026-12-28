@@ -6,6 +6,7 @@ netCDF4
 rasterio
 geopandas
 shapely
+pyproj
 scipy
 scikit-learn
 xgboost
