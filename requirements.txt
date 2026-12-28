@@ -1,0 +1,16 @@
+numpy
+pandas
+xarray
+h5py
+netCDF4
+rasterio
+geopandas
+shapely
+scipy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+imageio
+tqdm
+jupyterlab

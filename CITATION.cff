@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and contact the author for project-specific details."
+type: software
+title: "GNSS-R Soil Moisture Downscaling with Sentinel-1"
+authors:
+  - family-names: Jahangir
+    given-names: Saud
+date-released: 2026-12-28
